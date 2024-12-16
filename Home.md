@@ -57,6 +57,17 @@ Start Scene: Menu.map
 Lobby Scene: Lobby.map
 Game Scene : mainland.map / sea.map 
 
+DT_UIViewConfig.
+
+![image](https://github.com/user-attachments/assets/1a23f1b6-46dc-49bb-bd04-12c0f15481fa)
+
+ViewIDDef: umg unique id
+Init Visible: Is the initial display visible
+ActivationFocus: umg focus
+ResPath:Blueprint file
+Anim in Name/Anim Out Name: show ui anim name/hide ui anim name
+BaseZOrder/AdditionZOrder: UI display hierarchy
+
 ![image](https://github.com/user-attachments/assets/ec30eab4-9d6b-498b-acf3-5457ce0ea673)
 
 UMG Files
