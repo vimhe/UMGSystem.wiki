@@ -17,6 +17,22 @@ Place the plugin in the project pulgins directory
 
 ![image](https://github.com/user-attachments/assets/9b0865de-09a2-4b84-b59f-7749491058d6)
 
+# How to create new UMG
+
+1.Create a blueprint class inherited from GuiView class.
+2.add viewID in ViewIDDef.h
+
+![image](https://github.com/user-attachments/assets/5eb86f32-5cd6-43cb-8b80-811622c87421)
+
+3.open DT_UIViewConfig, add new data
+
+![image](https://github.com/user-attachments/assets/2b93609f-e67b-46f0-98e5-63ff1e9a59e3)
+
+4.calling methods
+
+![image](https://github.com/user-attachments/assets/c35228ee-faf5-4be2-b500-fb3301d55a69)
+
+
 # Blueprint Description:
 
 ![image](https://github.com/user-attachments/assets/72070ed5-0ade-45a1-835f-a08bcfcecb0e)
