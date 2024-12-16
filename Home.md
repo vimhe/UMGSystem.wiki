@@ -4,9 +4,9 @@
 
 1. download github project
 
-https://github.com/vimhe/Lobby-System
+https://github.com/vimhe/UMGSystem
 
-2. Buy plugins " Simple Lobby System ", and download it  
+2. Buy plugins " Advanced UMG System ", and download it  
 Place the plugin in the project pulgins directory
 
 3. modify number of players.
